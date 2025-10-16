@@ -143,3 +143,5 @@ cython_debug/
 !/data/
 !/logs/
 !/output/
+.idea
+**/*.onnx
